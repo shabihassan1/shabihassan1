@@ -26,7 +26,6 @@ The AI is usually the easy part. The hard part is the calendar that shows cancel
 | --- | --- |
 | **[AI Phone Receptionist](https://shabi-ux-folio.vercel.app/projects/ai-phone-receptionist)** | A voice agent for a US business that answers every inbound call, books appointments into the CRM against live availability and transfers the rest. Voiceflow and Make.com. Client work, so the code is private; the case study is public. |
 | **[B2B SaaS Platform Modules](https://shabi-ux-folio.vercel.app/projects/supply-chain-saas-modules)** | Product modules for a US software company in the industrial supply chain: a partner connection hub, a project takeoff tool and a commission portal, with idempotent transactions and EDI and partner API integration. Client work. |
-| **[HarmonyBot](https://github.com/shabihassan1/HarmonyBot-v1.0)** | A support chatbot on FastAPI and Llama-3-8B-Instruct, deployed with Docker on Hugging Face Spaces. Built during my internship at UrduX. |
 
 ## Stack
 
