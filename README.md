@@ -25,7 +25,7 @@ The AI is usually the easy part. The hard part is the calendar that shows cancel
 | Project | What it is |
 | --- | --- |
 | **[AI Phone Receptionist](https://shabi-ux-folio.vercel.app/projects/ai-phone-receptionist)** | A voice agent for a US business that answers every inbound call, books appointments into the CRM against live availability and transfers the rest. Voiceflow and Make.com. Client work, so the code is private; the case study is public. |
-| **[B2B SaaS Platform Modules](https://shabi-ux-folio.vercel.app/projects/supply-chain-saas-modules)** | Product modules for a US software company in the industrial supply chain: a partner connection hub, a project takeoff tool and a commission portal, with idempotent transactions and EDI and partner API integration. Client work. |
+| **[CRM Quotes & AI Takeoff Features](https://shabi-ux-folio.vercel.app/projects/supply-chain-saas-modules)** | For a US B2B SaaS company in the industrial supply chain: a CRM quotes module I built end to end (Python GraphQL API and Next.js UI), plus AI product cross-referencing and blueprint quantity checks in their construction takeoff tool. Client work. |
 
 ## Stack
 
@@ -34,7 +34,7 @@ The AI is usually the easy part. The hard part is the calendar that shows cancel
 | Conversational AI | Voiceflow, OpenAI API, Claude API, Gemini, LangChain, RAG, tool calling, knowledge bases |
 | Automation | Make.com, webhooks, REST APIs, JSON |
 | Integrations | GoHighLevel, RingCentral, Google Calendar, Google Sheets, Facebook Conversions API |
-| Engineering | Python, FastAPI, JavaScript, React.js, Node.js, PostgreSQL, Redis, FAISS, Docker, Git, CI/CD |
+| Engineering | Python, FastAPI, GraphQL, JavaScript, TypeScript, React.js, Next.js, Node.js, PostgreSQL, Redis, FAISS, Docker, Git, CI/CD |
 | Data and ML | SQL, Pandas, NumPy, Scikit-learn, Neo4j, Hugging Face |
 
 ## Background
