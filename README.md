@@ -27,6 +27,18 @@ The AI is usually the easy part. The hard part is the calendar that shows cancel
 | **[AI Phone Receptionist](https://shabi-ux-folio.vercel.app/projects/ai-phone-receptionist)** | A voice agent for a US business that answers every inbound call, books appointments into the CRM against live availability and transfers the rest. Voiceflow and Make.com. Client work, so the code is private; the case study is public. |
 | **[CRM Quotes & AI Takeoff Features](https://shabi-ux-folio.vercel.app/projects/supply-chain-saas-modules)** | For a US B2B SaaS company in the industrial supply chain: a CRM quotes module I built end to end (Python GraphQL API and Next.js UI), plus AI product cross-referencing and blueprint quantity checks in their construction takeoff tool. Client work. |
 
+## Open source
+
+I contribute to [Pipecat](https://github.com/pipecat-ai/pipecat), the open-source Python framework for real-time voice AI agents. I go after the same kind of failure I build against in client work: quiet in a demo, costly on a real call. Every report comes with a reproduction script, and every fix with regression tests.
+
+| Contribution | Status |
+| --- | --- |
+| [Gemini `run_inference` returned the model's reasoning instead of its answer](https://github.com/pipecat-ai/pipecat/pull/7081), which broke context summaries, LLM classifiers and voicemail detection whenever thought summaries were on | Merged |
+| [The bot went silent after a cough interrupted it while a background tool was running](https://github.com/pipecat-ai/pipecat/pull/7130) | In review |
+| [OpenAI `run_inference` sent two conflicting token limits](https://github.com/pipecat-ai/pipecat/pull/7102), so a summary's limit wasn't guaranteed to apply | In review |
+| [Phone calls clipped speech marked as uninterruptible](https://github.com/pipecat-ai/pipecat/issues/7127) (Twilio, Telnyx, Plivo and other telephony providers) | Reported; fix under discussion with maintainers |
+| [The "are you still there?" timer never restarted after a tool that doesn't trigger a reply](https://github.com/pipecat-ai/pipecat/issues/7128) | Reported |
+
 ## Stack
 
 | Area | Tools |
