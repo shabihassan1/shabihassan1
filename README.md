@@ -29,11 +29,13 @@ The AI is usually the easy part. The hard part is the calendar that shows cancel
 
 ## Open source
 
-I contribute to [Pipecat](https://github.com/pipecat-ai/pipecat), the open-source Python framework for real-time voice AI agents. I go after the same kind of failure I build against in client work: quiet in a demo, costly on a real call. Every report comes with a reproduction script, and every fix with regression tests.
+I contribute to [Pipecat](https://github.com/pipecat-ai/pipecat), the open-source Python framework for real-time voice AI agents. I go after the same kind of failure I build against in client work: quiet in a demo, costly on a real call. Every report comes with a reproduction script, and every fix with regression tests. Several of these came from building [pipecat-receptionist](https://github.com/shabihassan1/pipecat-receptionist), my open-source AI phone receptionist on Pipecat.
 
 | Contribution | Status |
 | --- | --- |
 | [Gemini `run_inference` returned the model's reasoning instead of its answer](https://github.com/pipecat-ai/pipecat/pull/7081), which broke context summaries, LLM classifiers and voicemail detection whenever thought summaries were on | Merged |
+| [Pipecat's Piper voice imported a package name that piper-tts 1.9 renamed](https://github.com/pipecat-ai/pipecat/pull/7279), so every import raised a deprecation warning | Merged |
+| [The development runner crashed on Windows when its output was redirected to a file](https://github.com/pipecat-ai/pipecat/pull/7278) | Approved |
 | [The bot went silent after a cough interrupted it while a background tool was running](https://github.com/pipecat-ai/pipecat/pull/7130) | In review |
 | [OpenAI `run_inference` sent two conflicting token limits](https://github.com/pipecat-ai/pipecat/pull/7102), so a summary's limit wasn't guaranteed to apply | In review |
 | [Phone calls clipped speech marked as uninterruptible](https://github.com/pipecat-ai/pipecat/issues/7127) (Twilio, Telnyx, Plivo and other telephony providers) | Reported; fix under discussion with maintainers |
