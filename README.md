@@ -24,6 +24,7 @@ The AI is usually the easy part. The hard part is the calendar that shows cancel
 
 | Project | What it is |
 | --- | --- |
+| **[pipecat-receptionist](https://github.com/shabihassan1/pipecat-receptionist)** | My open-source AI phone receptionist on Pipecat, for a fictional plumbing business. It books appointments into a calendar that can't double-book, handles silence, coughs and transfers to a person, and switches LLM provider mid-call when one fails. Bring your own keys: Gemini, Groq, OpenAI, Anthropic, Deepgram, Cartesia, ElevenLabs or local Piper. |
 | **[AI Phone Receptionist](https://shabi-ux-folio.vercel.app/projects/ai-phone-receptionist)** | A voice agent for a US business that answers every inbound call, books appointments into the CRM against live availability and transfers the rest. Voiceflow and Make.com. Client work, so the code is private; the case study is public. |
 | **[CRM Quotes & AI Takeoff Features](https://shabi-ux-folio.vercel.app/projects/supply-chain-saas-modules)** | For a US B2B SaaS company in the industrial supply chain: a CRM quotes module I built end to end (Python GraphQL API and Next.js UI), plus AI product cross-referencing and blueprint quantity checks in their construction takeoff tool. Client work. |
 
@@ -38,8 +39,10 @@ I contribute to [Pipecat](https://github.com/pipecat-ai/pipecat), the open-sourc
 | [The development runner crashed on Windows when its output was redirected to a file](https://github.com/pipecat-ai/pipecat/pull/7278) | Merged |
 | [The bot went silent after a cough interrupted it while a background tool was running](https://github.com/pipecat-ai/pipecat/pull/7130) | In review |
 | [OpenAI `run_inference` sent two conflicting token limits](https://github.com/pipecat-ai/pipecat/pull/7102), so a summary's limit wasn't guaranteed to apply | In review |
-| [Phone calls clipped speech marked as uninterruptible](https://github.com/pipecat-ai/pipecat/issues/7127) (Twilio, Telnyx, Plivo and other telephony providers) | Reported; fix under discussion with maintainers |
+| [Phone calls clipped speech marked as uninterruptible](https://github.com/pipecat-ai/pipecat/issues/7127) (Twilio, Telnyx, Plivo and other telephony providers) | Reported; [Twilio fix](https://github.com/pipecat-ai/pipecat/pull/7301) in review, which I tested with a timing sweep |
 | [The "are you still there?" timer never restarted after a tool that doesn't trigger a reply](https://github.com/pipecat-ai/pipecat/issues/7128) | Reported |
+| [A turn could end on the first half of an utterance when the speech-to-text service delivered it as two final transcripts](https://github.com/pipecat-ai/pipecat/issues/7306), which then interrupted the bot's reply | Reported; [community fix](https://github.com/pipecat-ai/pipecat/pull/7362) in review, which I tested |
+| [An interruption reported a time-to-first-byte metric for an LLM request that never produced output](https://github.com/pipecat-ai/pipecat/issues/7307) | Reported; [community fix](https://github.com/pipecat-ai/pipecat/pull/7310) in review, which I tested |
 
 ## Stack
 
